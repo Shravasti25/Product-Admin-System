@@ -29,5 +29,5 @@ It includes features like **Add**, **Update**, **Delete**, **Search**, and **Vie
 | **Server**        | Embedded Tomcat                                               |
 
 
-## 🧱 Project Architecture
+
 

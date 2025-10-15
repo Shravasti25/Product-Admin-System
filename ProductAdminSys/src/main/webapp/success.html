@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - Login Success</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+            min-height: 100vh;
+        }
+        .dashboard-card {
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .dashboard-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .form-control:focus {
+            box-shadow: none;
+            border-color: #ff6f61;
+        }
+        .btn-custom {
+            transition: all 0.3s;
+        }
+        .btn-custom:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container py-5">
+    <div class="text-center mb-5">
+        <div class="alert alert-success fs-4 shadow-sm rounded-3" role="alert">
+            ✅ You are successfully logged in!
+        </div>
+    </div>
+
+    <div class="row justify-content-center g-4">
+        <!-- View Product Card -->
+        <div class="col-md-4">
+            <div class="card dashboard-card text-center p-4 shadow-sm">
+                <i class="bi bi-card-list fs-1 mb-3 text-primary"></i>
+                <h5 class="card-title mb-3">View Products</h5>
+                <a href="/product" class="btn btn-primary btn-lg btn-custom">📋 View List</a>
+            </div>
+        </div>
+
+        <!-- Add Product Card -->
+        <div class="col-md-4">
+            <div class="card dashboard-card text-center p-4 shadow-sm">
+                <i class="bi bi-plus-circle fs-1 mb-3 text-success"></i>
+                <h5 class="card-title mb-3">Add Product</h5>
+                <a href="/add" class="btn btn-success btn-lg btn-custom">➕ Add</a>
+            </div>
+        </div>
+
+        <!-- Update Product Card -->
+        <div class="col-md-4">
+            <div class="card dashboard-card text-center p-4 shadow-sm">
+                <i class="bi bi-pencil-square fs-1 mb-3 text-warning"></i>
+                <h5 class="card-title mb-3">Update Product</h5>
+                <form action="/update" method="get" class="d-flex justify-content-center">
+                    <input type="number" name="proid" class="form-control me-2" placeholder="Enter Product ID" required min="1">
+                    <button type="submit" class="btn btn-warning text-white btn-custom">✏️ Update</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Search Product Card -->
+        <div class="col-md-4">
+            <div class="card dashboard-card text-center p-4 shadow-sm">
+                <i class="bi bi-search fs-1 mb-3 text-info"></i>
+                <h5 class="card-title mb-3">Search Product</h5>
+                <form action="/search" method="post" class="d-flex justify-content-center">
+                    <input type="number" name="proid" class="form-control me-2" placeholder="Product ID" required min="1">
+                    <button type="submit" class="btn btn-info text-white btn-custom">🔍 Search</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Delete Product Card -->
+        <div class="col-md-4">
+            <div class="card dashboard-card text-center p-4 shadow-sm">
+                <i class="bi bi-trash fs-1 mb-3 text-danger"></i>
+                <h5 class="card-title mb-3">Delete Product</h5>
+                <a href="/delete" class="btn btn-danger btn-lg btn-custom">🗑️ Delete</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
